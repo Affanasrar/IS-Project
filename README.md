@@ -135,7 +135,7 @@ Scan results and CVEs are displayed in the terminal and saved to a PDF report.
 ## Folder Structure
 
 ```
-vuln-hawk/
+
 ├── basic/
 │   ├── info/
 │   │   ├── .gitignore_info.txt
